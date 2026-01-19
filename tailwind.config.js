@@ -1,0 +1,70 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        maroon: {
+          50: '#fdf2f4',
+          100: '#fce7eb',
+          200: '#f9d0d9',
+          300: '#f4a8b8',
+          400: '#ed7891',
+          500: '#e14d6f',
+          600: '#cc2f5b',
+          700: '#ab204a',
+          800: '#8e1d42',
+          900: '#7a1c3d',
+        },
+        gold: {
+          50: '#fefce8',
+          100: '#fef9c3',
+          200: '#fef08a',
+          300: '#fde047',
+          400: '#facc15',
+          500: '#eab308',
+          600: '#ca8a04',
+          700: '#a16207',
+          800: '#854d0e',
+          900: '#713f12',
+        },
+        blush: {
+          50: '#fef2f3',
+          100: '#fde6e8',
+          200: '#fbd0d5',
+          300: '#f7aab2',
+          400: '#f27a8a',
+          500: '#e74c63',
+          600: '#d12b4b',
+          700: '#b01e3e',
+          800: '#931b3a',
+          900: '#7e1a37',
+        },
+        ivory: {
+          50: '#fefdfb',
+          100: '#fefcf7',
+          200: '#fdf9ef',
+          300: '#fbf5e3',
+          400: '#f9efd1',
+          500: '#f6e7bb',
+          600: '#ebd493',
+          700: '#d9b76a',
+          800: '#b79354',
+          900: '#947648',
+        },
+      },
+      fontFamily: {
+        serif: ['Playfair Display', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      boxShadow: {
+        'soft': '0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04)',
+        'soft-lg': '0 10px 40px -10px rgba(0, 0, 0, 0.1), 0 20px 25px -5px rgba(0, 0, 0, 0.04)',
+      },
+    },
+  },
+  plugins: [],
+}
